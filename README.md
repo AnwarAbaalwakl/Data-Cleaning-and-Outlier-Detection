@@ -1,0 +1,1 @@
+This project demonstrates data preprocessing and exploratory data analysis using Python, Pandas, NumPy, Matplotlib, and Seaborn. It focuses on identifying missing values, removing columns with excessive missing data, detecting outliers using the Interquartile Range (IQR) method, and visualizing data distributions and relationships.
